@@ -20,4 +20,5 @@ Titel | Der angezeigte Name des Artikels
 Beschreibung | Die Beschreibung, die auf der Startseite auf der Artikelkarte zu sehen ist. Sie sollte das Thema des Artikels in 1 o. 2 Sätzen beschreiben.
 Bildquelle | Die Quelle des Bildes auf der Artikelkarte sowie das große Bild in der Artikelansicht. Muss die URL eines Bildes sein (```.png```, ```.jpg```, ```.gif``` etc)
 Veröffentlichungsdatum | Datum der Veröffentlichung (um 15:10). Artikel werden nach VD geordnet.
-Kategorie | Die Kategorie :open_mouth:
+Kategorie | Die Kategorie (:open_mouth:)
+Text | Der eig. Inhalt des Artikels (mit [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) oder HTML formatierbar)
