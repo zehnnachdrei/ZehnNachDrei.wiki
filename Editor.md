@@ -1,4 +1,4 @@
-Der Editor ist unter [/editor](http://zehnnachdrei.de/editor) verfügbar (oder mit dem [Befehl](https://github.com/zehnnachdrei/ZehnNachDrei/wiki/Befehle) s. [In der App bearbeiten](https://github.com/zehnnachdrei/ZehnNachDrei/wiki/In-der-App-bearbeiten)).
+Der Editor ist unter [/editor](http://zehnnachdrei.de/editor) verfügbar (oder mit dem [Befehl](https://github.com/zehnnachdrei/ZehnNachDrei/wiki/Befehle) ```/editor.``` s. [In der App bearbeiten](https://github.com/zehnnachdrei/ZehnNachDrei/wiki/In-der-App-bearbeiten)).
 
 Er ist das Werkzeug mit dem alle Artikel bearbeitet werden können. Wenn man ihn öffnet sieht man eine Übersicht aller Artikel:
 
