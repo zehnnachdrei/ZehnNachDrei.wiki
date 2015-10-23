@@ -1,5 +1,6 @@
 Willkommen im Wiki.
 
 - [Account erstellen](https://github.com/zehnnachdrei/ZehnNachDrei/wiki/Account-erstellen)
-- Editor
-- 
+- [Editor](https://github.com/zehnnachdrei/ZehnNachDrei/wiki/Editor)
+- Befehle
+- [In der App bearbeiten]()
