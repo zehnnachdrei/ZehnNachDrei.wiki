@@ -10,4 +10,4 @@ Dann unten rechts auf "Create account"
 
 ![](http://i.imgur.com/EqpYG0u.png)
 
-Gebt dann eure Daten ein und ihr seid fertig!
+Gebt dann eure Daten ein, klickt auf "Create account" und ihr seid fertig!
