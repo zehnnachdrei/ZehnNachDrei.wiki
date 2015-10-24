@@ -7,4 +7,4 @@ Befehle werden in die Suchleiste eingegeben und beginnen immer mit einem ```/```
 Befehl | Was er tut
 --------- | ---------
 ```editor``` | Öffnet den [Editor](https://github.com/zehnnachdrei/ZehnNachDrei/wiki/Editor)
-
+```mail``` | Öffnet den Mail log in
