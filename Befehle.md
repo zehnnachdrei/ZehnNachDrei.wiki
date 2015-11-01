@@ -8,3 +8,4 @@ Befehl | Was er tut
 --------- | ---------
 ```editor``` | Öffnet den [Editor](https://github.com/zehnnachdrei/ZehnNachDrei/wiki/Editor)
 ```mail``` | Öffnet den Mail log in
+```logs``` | Öffnet die Logs
