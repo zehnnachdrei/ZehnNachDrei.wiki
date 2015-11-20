@@ -22,3 +22,4 @@ Bildquelle | Die Quelle des Bildes auf der Artikelkarte sowie das große Bild in
 Veröffentlichungsdatum | Datum der Veröffentlichung (um 15:10). Artikel werden nach VD geordnet.
 Kategorie | Die Kategorie (:open_mouth:)
 Text | Der eig. Inhalt des Artikels (mit [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) oder HTML formatierbar)
+Umfrage | Das JSON für die Umfrage ([weite Infos](https://github.com/zehnnachdrei/ZehnNachDrei/wiki/Umfragen))
