@@ -2,7 +2,7 @@ Umfragen können mit JSON erstellt werden:
 
 ## Schlüssel-Werte-Tabelle
 Schüssel | Wert
----------------
+-------|--------
 question | Die Frage
 options | Ein [Array](http://www.json.org/) der Antwortmöglichkeiten
 
